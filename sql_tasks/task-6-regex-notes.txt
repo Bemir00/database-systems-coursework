@@ -1,0 +1,51 @@
+Task 6 - RegexOne Hazirlik Notlari
+
+Bu task icin SQL sorgusu yazilmiyor. RegexOne.com uzerindeki dersleri tamamlaman ve temel regex mantigini anlaman bekleniyor.
+
+Temel kavramlar:
+
+1. Normal karakterler
+Bir regex icindeki normal harf ve sayilar kendileriyle eslesir.
+Ornek: cat regexi "cat" metnini bulur.
+
+2. Nokta karakteri
+. tek bir herhangi karakter anlamina gelir.
+Ornek: c.t, "cat", "cut", "c9t" gibi metinlerle eslesebilir.
+
+3. Karakter siniflari
+[abc] karakterlerden birini secer.
+[0-9] bir rakam secer.
+[A-Za-z] buyuk veya kucuk harf secer.
+
+4. Olumsuz karakter sinifi
+[^0-9] rakam olmayan tek bir karakter secer.
+
+5. Tekrar operatorleri
+* onceki ifadeden 0 veya daha fazla adet ister.
++ onceki ifadeden 1 veya daha fazla adet ister.
+? onceki ifadeyi opsiyonel yapar.
+{3} tam 3 tekrar ister.
+{2,5} 2 ile 5 tekrar ister.
+
+6. Baslangic ve bitis
+^ metnin basini temsil eder.
+$ metnin sonunu temsil eder.
+Bu ikisi birlikte kullanilinca tum metnin kurala uymasi istenir.
+
+7. Kacis karakteri
+Regexte ozel anlami olan bir karakteri normal karakter olarak aramak icin ters egik cizgi kullanilir.
+Ornek: \. normal nokta karakterini arar.
+
+8. Email icin basit mantik
+Bir email filtresi genelde uc parcadan olusur:
+local_part + @ + domain
+Task 7 icin ornek desen:
+^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.edu\.pl$
+
+Bu desenin anlami:
+^ metnin basindan basla.
+[A-Za-z0-9._%+-]+ @ isaretinden once en az bir gecerli karakter olsun.
+@ email icinde zorunlu @ karakteri olsun.
+[A-Za-z0-9.-]+ domain kisminda en az bir karakter olsun.
+\.edu\.pl domain edu.pl ile bitsin.
+$ metnin sonunda bitir.
